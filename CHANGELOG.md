@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.2.1] - 2026-11-29
+
+### Fixed
+- The 3.2.0 archive on pub.dev contained 63 leftover build files (`android/`, `ios/Pods/`) from the machine it was published from. They are inert, since the package has no platform code, but they do not belong in it. The root platform folders are now excluded from publishing. No code changes.
+
 ## [3.2.0] - 2026-11-29
 
 ### Added
