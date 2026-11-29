@@ -66,6 +66,16 @@ example/*.iml
 .fvmrc
 compat/
 
+# The package has no platform code. These folders only exist at the root as
+# leftovers in checkouts that predate the move of the demo app to example/,
+# where the ignore rules that used to cover their build output now live.
+/android/
+/ios/
+/linux/
+/macos/
+/web/
+/windows/
+
 # Platform runners of the example app; recreate them with `flutter create .`
 example/android/
 example/ios/
