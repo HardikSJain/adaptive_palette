@@ -33,3 +33,9 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: '>=5.0.0 <7.0.0'
+
+flutter:
+  # The deprecated Adaptive* widgets show Material icons as image error
+  # placeholders. The font itself is only bundled when the app sets this flag;
+  # declaring it here makes the Flutter tool tell app developers who have not.
+  uses-material-design: true
