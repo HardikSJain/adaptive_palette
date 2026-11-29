@@ -28,7 +28,7 @@ Create stunning, music app-style backgrounds that adapt to your images with smoo
 
 ```yaml
 dependencies:
-  adaptive_palette: ^3.2.0
+  adaptive_palette: ^3.2.1
 ```
 
 ## Quick Start
